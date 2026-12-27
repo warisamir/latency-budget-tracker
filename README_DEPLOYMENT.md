@@ -155,8 +155,7 @@ See **[DEPLOYMENT_GUIDE.md](./DEPLOYMENT_GUIDE.md#troubleshooting)** for more.
 
 1. **[DEPLOYMENT_GUIDE.md](./DEPLOYMENT_GUIDE.md)** ← Start here for production deployment
 2. **[DEPLOYMENT_CHANGES.md](./DEPLOYMENT_CHANGES.md)** ← See what changed and why
-3. **[CLAUDE.md](./backend/CLAUDE.md)** ← Backend architecture & patterns
-4. **[MONITORING_SETUP.md](./backend/MONITORING_SETUP.md)** ← Grafana/Kibana guide
+3. **[MONITORING_SETUP.md](./backend/MONITORING_SETUP.md)** ← Grafana/Kibana guide
 
 ---
 

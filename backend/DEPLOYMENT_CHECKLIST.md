@@ -105,7 +105,6 @@
 ## ✅ Documentation
 
 ### Code Documentation
-- [x] CLAUDE.md - Comprehensive project documentation
   - Architecture overview
   - Design patterns explained
   - Logging standards
@@ -211,10 +210,9 @@ Your backend is now production-ready! Here's what's been done:
 ## Support
 
 For questions or issues:
-1. Check CLAUDE.md for architecture and standards
-2. Check RENDER_DEPLOYMENT.md for deployment issues
-3. Review logs on Render dashboard
-4. Check error traces in `/actuator/health`
+1. Check RENDER_DEPLOYMENT.md for deployment issues
+2. Review logs on Render dashboard
+3. Check error traces in `/actuator/health`
 
 ---
 
